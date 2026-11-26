@@ -29,7 +29,7 @@ export default function Login() {
   return (
     <div className="auth-page">
       <form className="auth-card" onSubmit={handleSubmit}>
-        <h1>Employee Management System</h1>
+        <h1>PayFlow</h1>
         <p className="auth-subtitle">Sign in to continue</p>
 
         {error && <div className="alert alert-error">{error}</div>}
