@@ -12,7 +12,7 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <div className="navbar-brand">EMS</div>
+      <div className="navbar-brand">PayFlow</div>
       <div className="navbar-links">
         <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
           Employees
