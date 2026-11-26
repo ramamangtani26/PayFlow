@@ -1,8 +1,8 @@
-# Employee Management System — Backend (Spring Boot)
+# PayFlow — Backend (Spring Boot)
 
-REST API rebuild of the original console-based Employee Management System.
+REST API backend for PayFlow, a payroll and employee advance management system built using Java and Spring Boot.
 
-## Stack
+## Tech Stack
 Java 17 · Spring Boot 3.3 · Spring Data JPA · Microsoft SQL Server · Bean Validation · Lombok · springdoc-openapi
 
 ## Run locally
