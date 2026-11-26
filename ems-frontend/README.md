@@ -1,4 +1,4 @@
-# Employee Management System — Frontend (React + Vite)
+# PayFlow — Frontend (React + Vite)
 
 ## Setup
 ```
